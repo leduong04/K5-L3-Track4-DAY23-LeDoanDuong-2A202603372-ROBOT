@@ -1,7 +1,7 @@
 # Day 23 · Báo cáo · nhánh ROBOT
 
 - Họ tên: Le Doan Duong
-- MSSV: 202603372
+- MSSV: 2A202603372
 - Nhánh chính: ROBOT
 - Dùng AI thế nào (nếu có): Không dùng AI sinh mã; toàn bộ TODO được viết thủ công theo docstring và test.
 
